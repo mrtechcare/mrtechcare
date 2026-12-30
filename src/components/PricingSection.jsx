@@ -16,17 +16,27 @@ import {
   Wrench,
   Smartphone,
   Briefcase,
-  TrendingUp
+  TrendingUp,
+  Globe
 } from 'lucide-react';
 
 export const PricingSection = () => {
   const { t, language } = useLanguage();
   const [pricingCategory, setPricingCategory] = useState('all');
+  const [glitchActive, setGlitchActive] = useState(false);
+
+  const handleCategoryClick = (catId) => {
+    setPricingCategory(catId);
+    setGlitchActive(false);
+    requestAnimationFrame(() => setGlitchActive(true));
+    setTimeout(() => setGlitchActive(false), 340);
+  };
 
   const pricingCategories = [
     { id: 'all', label: language === 'hi' ? 'सभी दरें (All)' : 'All Rates' },
     { id: 'repair', label: language === 'hi' ? 'कंप्यूटर व विंडोज' : 'Computer & Windows', icon: Wrench },
     { id: 'mobile', label: language === 'hi' ? 'मोबाइल व फर्मवेयर' : 'Mobile & Firmware', icon: Smartphone },
+    { id: 'digital', label: language === 'hi' ? 'वेब व ऐप डेवलपमेंट' : 'Web & App Dev', icon: Globe },
     { id: 'amc', label: language === 'hi' ? 'एएमसी (AMC)' : 'AMC Maintenance', icon: Briefcase },
     { id: 'trading', label: language === 'hi' ? 'ट्रेडिंग ऑटोमेशन' : 'Trading Systems', icon: TrendingUp },
   ];
@@ -37,7 +47,7 @@ export const PricingSection = () => {
   });
 
   return (
-    <section id="pricing" className="py-16 lg:py-20 relative bg-slate-50 dark:bg-midnight-950 border-t border-slate-200 dark:border-white/5 transition-colors duration-200">
+    <section id="pricing" className="py-16 lg:py-20 relative bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid border-t border-slate-200 dark:border-white/[0.08] transition-colors duration-200">
       
       {/* Background Glow */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-flame-500/10 blur-[140px] pointer-events-none rounded-full" />
@@ -67,12 +77,12 @@ export const PricingSection = () => {
             return (
               <button
                 key={cat.id}
-                onClick={() => setPricingCategory(cat.id)}
+                onClick={() => handleCategoryClick(cat.id)}
                 type="button"
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-flame-500 ${
+                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500] ${
                   isActive
-                    ? 'bg-gradient-to-r from-flame-500 to-crimson-600 text-white shadow-md'
-                    : 'bg-white dark:bg-midnight-900 text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 border border-slate-200 dark:border-white/10 shadow-xs'
+                    ? `bg-[#FF5500] text-white shadow-glow-orange ${glitchActive ? 'animate-cyber-glitch' : ''}`
+                    : 'bg-white dark:bg-[#121216] text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 border border-slate-200 dark:border-white/[0.08] shadow-xs'
                 }`}
                 aria-pressed={isActive}
               >
@@ -90,17 +100,19 @@ export const PricingSection = () => {
             return (
               <div
                 key={plan.id}
-                className={`relative flex flex-col justify-between rounded-2xl p-6 sm:p-7 transition-all duration-300 ${
-                  plan.popular
-                    ? 'bg-white dark:bg-midnight-900 border-2 border-flame-500 shadow-xl'
-                    : 'bg-white dark:bg-midnight-900/90 border border-slate-200 dark:border-white/10 hover:border-flame-500/40 shadow-sm hover:shadow-md'
+                className={`card-theme relative flex flex-col justify-between rounded-2xl p-6 sm:p-7 ${
+                  plan.flagship
+                    ? 'ring-2 ring-[#FF5500] dark:ring-[#FF5500]'
+                    : plan.popular
+                    ? 'border-[#FF5500]/70 dark:border-[#FF5500]/60'
+                    : ''
                 }`}
               >
-                {/* Popular Ribbon with Flame Icon */}
-                {plan.popular && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-gradient-to-r from-flame-500 to-crimson-600 text-white text-[11px] font-bold tracking-wider uppercase shadow-md flex items-center gap-1.5">
+                {/* Popular / Flagship Ribbon */}
+                {(plan.popular || plan.flagship) && (
+                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-[#FF5500] text-white text-[11px] font-bold tracking-wider uppercase shadow-glow-orange flex items-center gap-1.5 whitespace-nowrap">
                     <Flame className="w-3 h-3 text-amber-200 fill-current" />
-                    <span>{t('pricing.popularBadge')}</span>
+                    <span>{plan.flagship ? (language === 'hi' ? 'फ्लैगशिप डिजिटल सेवा' : 'Flagship Digital Service') : t('pricing.popularBadge')}</span>
                   </div>
                 )}
 

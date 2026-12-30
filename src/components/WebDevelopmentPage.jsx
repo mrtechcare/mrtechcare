@@ -177,9 +177,9 @@ export const WebDevelopmentPage = ({ onNavigate }) => {
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-electric-500/5 rounded-full blur-3xl pointer-events-none" />
 
           <div className="relative z-10 max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-flame-100 dark:bg-flame-500/15 border border-flame-200 dark:border-flame-500/30 text-flame-700 dark:text-flame-400 text-xs font-bold font-mono uppercase tracking-wide mb-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF5500]/10 border border-[#FF5500]/30 text-[#FF5500] text-xs font-bold font-mono uppercase tracking-wide mb-4">
               <Globe className="w-3.5 h-3.5" />
-              <span>{language === 'hi' ? 'आधुनिक वेब इंजीनियरिंग' : 'Modern Web Engineering'}</span>
+              <span>{language === 'hi' ? 'फ्लैगशिप डिजिटल सेवा • वेब इंजीनियरिंग' : 'Flagship Digital Service • Web Engineering'}</span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
@@ -196,12 +196,12 @@ export const WebDevelopmentPage = ({ onNavigate }) => {
 
             {/* Quick Metrics Bar (Without 100% IP claim) */}
             <div className="mt-6 pt-6 border-t border-slate-100 dark:border-white/10 grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <div className="p-3 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/5">
+              <div className="p-3 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#FF5500]/30 dark:border-[#FF5500]/40">
                 <span className="block text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                  {language === 'hi' ? 'शुरुआती बेसलाइन मूल्य' : 'Starting Baseline Price'}
+                  {language === 'hi' ? 'शुरुआती बेसलाइन मूल्य (फ्लैगशिप)' : 'Flagship Starting Price'}
                 </span>
-                <span className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white font-mono">
-                  ₹4,999 <span className="text-xs text-slate-500 font-normal font-sans">{language === 'hi' ? 'से शुरू' : 'onwards'}</span>
+                <span className="text-lg sm:text-xl font-extrabold text-[#FF5500] font-mono">
+                  ₹19,999 <span className="text-xs text-slate-500 font-normal font-sans">{language === 'hi' ? 'से शुरू' : 'onwards'}</span>
                 </span>
               </div>
 
@@ -433,11 +433,11 @@ export const WebDevelopmentPage = ({ onNavigate }) => {
               <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {language === 'hi' ? (
                   <>
-                    <strong className="text-slate-900 dark:text-white font-mono">₹4,999</strong> हमारा एंट्री-लेवल शुरुआती बेसलाइन मूल्य है, जो बुनियादी सिंगल-पेज लैंडिंग साइट या बेसिक वेब उपस्थिति के लिए उपयुक्त है। अंतिम परियोजना लागत आपके प्रोजेक्ट के विशिष्ट कार्यक्षेत्र पर निर्भर करती है—जैसे कुल पृष्ठों की संख्या, कस्टम डिजाइन, डेटाबेस व फॉर्म्स, और तृतीय-पक्ष एकीकरण। हर मल्टी-पेज या कस्टम प्रोजेक्ट के लिए काम शुरू होने से पहले एक स्पष्ट, लिखित कोटेशन प्रदान किया जाता है।
+                    <strong className="text-slate-900 dark:text-white font-mono">₹19,999</strong> हमारा फ्लैगशिप वेबसाइट बिल्डिंग एवं डेवलपमेंट शुरुआती बेसलाइन मूल्य है। अंतिम परियोजना लागत आपके प्रोजेक्ट के विशिष्ट कार्यक्षेत्र पर निर्भर करती है—जैसे कुल पृष्ठों की संख्या, कस्टम डिजाइन, डेटाबेस व फॉर्म्स, और तृतीय-पक्ष एकीकरण। हर मल्टी-पेज या कस्टम प्रोजेक्ट के लिए काम शुरू होने से पहले एक स्पष्ट, लिखित कोटेशन प्रदान किया जाता है।
                   </>
                 ) : (
                   <>
-                    <strong className="text-slate-900 dark:text-white font-mono">₹4,999 onwards</strong> represents our baseline starting price for an entry-level, single-purpose landing page or basic web presence. Final project cost is determined by your specific requirements—including total number of pages, custom UI/UX design depth, database integrations, dynamic forms, and third-party APIs. Every multi-page or functional business website receives an itemized, transparent quotation before work commences.
+                    <strong className="text-slate-900 dark:text-white font-mono">₹19,999 onwards</strong> represents our flagship starting price for website building and development. Final project cost is determined by your specific requirements—including total number of pages, custom UI/UX design depth, database integrations, dynamic forms, and third-party APIs. Every multi-page or functional business website receives an itemized, transparent quotation before work commences.
                   </>
                 )}
               </p>
@@ -762,7 +762,7 @@ export const WebDevelopmentPage = ({ onNavigate }) => {
                 onChange={handleInputChange}
                 className="w-full px-3 py-2.5 rounded-lg bg-white dark:bg-midnight-950 border border-slate-300 dark:border-white/10 text-xs focus:ring-2 focus:ring-flame-500 focus:outline-none"
               >
-                <option value="Single Landing Page (Starting Baseline)">Single Landing Page (Starting Baseline - ₹4,999 onwards)</option>
+                <option value="Single Landing Page (Starting Baseline)">Single Landing Page (Starting Baseline - ₹19,999 onwards)</option>
                 <option value="Multi-Page Website (3-5 Pages)">Multi-Page Website (3–5 Pages - Quotation-based)</option>
                 <option value="Comprehensive Business Portal (6-12 Pages)">Comprehensive Business Portal (6–12 Pages - Quotation-based)</option>
                 <option value="Custom Web App / Portal with Database">Custom Web App / Portal with Database (Quotation-based)</option>
@@ -831,8 +831,8 @@ export const WebDevelopmentPage = ({ onNavigate }) => {
               </h4>
               <p className="text-xs text-slate-400">
                 {language === 'hi' 
-                  ? 'Android और iOS दोनों के लिए क्रॉस-प्लेटफॉर्म मोबाइल ऐप डेवलपमेंट (₹9,999 से शुरू)।' 
-                  : 'Cross-platform Android & iOS applications starting from ₹9,999 onwards.'}
+                  ? 'Android और iOS दोनों के लिए क्रॉस-प्लेटफॉर्म मोबाइल ऐप डेवलपमेंट (₹7,999 से शुरू)।' 
+                  : 'Cross-platform Android & iOS applications starting from ₹7,999 onwards.'}
               </p>
             </div>
           </div>

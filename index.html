@@ -11,6 +11,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function() {
+        try {
+          var q = new URLSearchParams(window.location.search).get('theme');
+          var t = (q === 'light' || q === 'dark') ? q : localStorage.getItem('mrtechcare_theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          document.documentElement.classList.add(t);
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
     
     <!-- Primary Meta Tags -->
     <title>MrTech Care | Computer, Laptop & Mobile Repair | Delhi NCR & Remote India</title>
@@ -87,7 +100,7 @@
           "name": "India"
         }
       ],
-      "priceRange": "₹199 - ₹1499+",
+      "priceRange": "₹199 - ₹19999+",
       "paymentAccepted": "Cash, UPI, Online Transfer",
       "currenciesAccepted": "INR",
       "openingHoursSpecification": [

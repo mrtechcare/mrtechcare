@@ -51,7 +51,7 @@ export const RemoteSupportSection = () => {
   ];
 
   return (
-    <section id="remote-support" className="py-16 lg:py-20 relative bg-slate-50 dark:bg-midnight-950 border-t border-slate-200 dark:border-white/5 transition-colors duration-200">
+    <section id="remote-support" className="py-16 lg:py-20 relative bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid border-t border-slate-200 dark:border-white/[0.08] transition-colors duration-200">
       
       {/* Background radial glow */}
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-electric-500/10 blur-[160px] pointer-events-none rounded-full" />

@@ -80,7 +80,9 @@ export const ServiceCard = ({ service, onNavigate }) => {
   };
 
   return (
-    <div className="group relative flex flex-col justify-between rounded-2xl bg-white dark:bg-midnight-950 border border-slate-200 dark:border-white/10 hover:border-flame-500/60 dark:hover:border-flame-500 p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+    <div className={`card-theme group relative flex flex-col justify-between rounded-2xl p-6 ${
+      service.id === 'web-development' ? 'ring-1 ring-[#FF5500]/40 dark:ring-[#FF5500]/50' : ''
+    }`}>
       
       {/* Top Header */}
       <div>

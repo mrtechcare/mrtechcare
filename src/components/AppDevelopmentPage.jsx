@@ -205,7 +205,7 @@ export const AppDevelopmentPage = ({ onNavigate }) => {
                   {language === 'hi' ? 'शुरुआती बेसलाइन मूल्य' : 'Starting Baseline Price'}
                 </span>
                 <span className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white font-mono">
-                  ₹9,999 <span className="text-xs text-slate-500 font-normal font-sans">{language === 'hi' ? 'से शुरू' : 'onwards'}</span>
+                  ₹7,999 <span className="text-xs text-slate-500 font-normal font-sans">{language === 'hi' ? 'से शुरू' : 'onwards'}</span>
                 </span>
               </div>
 
@@ -437,11 +437,11 @@ export const AppDevelopmentPage = ({ onNavigate }) => {
               <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {language === 'hi' ? (
                   <>
-                    <strong className="text-slate-900 dark:text-white font-mono">₹9,999</strong> हमारा एंट्री-लेवल शुरुआती बेसलाइन मूल्य है, जो बुनियादी यूटिलिटी इंटरफेस या प्रारंभिक प्रोटोटाइप के लिए मान्य है। बहु-स्क्रीन वाले वाणिज्यिक ऐप्स, यूजर ऑथेंटिकेशन, लाइव डेटाबेस, पुश नोटिफिकेशन और ऐप स्टोर परिनियोजन से युक्त प्रोजेक्ट्स कोटेशन-आधारित होते हैं। अंतिम लागत आपके चुने हुए प्लेटफॉर्म्स (Android, iOS या दोनों), स्क्रीन की संख्या, बैकएंड जटिलता और एकीकरण पर निर्भर करती है।
+                    <strong className="text-slate-900 dark:text-white font-mono">₹7,999</strong> हमारा एंट्री-लेवल शुरुआती बेसलाइन मूल्य है, जो बुनियादी यूटिलिटी इंटरफेस या प्रारंभिक प्रोटोटाइप के लिए मान्य है। बहु-स्क्रीन वाले वाणिज्यिक ऐप्स, यूजर ऑथेंटिकेशन, लाइव डेटाबेस, पुश नोटिफिकेशन और ऐप स्टोर परिनियोजन से युक्त प्रोजेक्ट्स कोटेशन-आधारित होते हैं। अंतिम लागत आपके चुने हुए प्लेटफॉर्म्स (Android, iOS या दोनों), स्क्रीन की संख्या, बैकएंड जटिलता और एकीकरण पर निर्भर करती है।
                   </>
                 ) : (
                   <>
-                    <strong className="text-slate-900 dark:text-white font-mono">₹9,999 onwards</strong> represents our baseline starting price for an introductory utility, simple tool, or initial prototype interface. Complete commercial mobile applications with multiple functional screens, user authentication, live databases, push notifications, and store deployment are quotation-based. Final cost is calculated directly from your scope—target platforms (Android, iOS, or both), total screen count, backend complexity, offline capability, and third-party integrations.
+                    <strong className="text-slate-900 dark:text-white font-mono">₹7,999 onwards</strong> represents our baseline starting price for an introductory utility, simple tool, or initial prototype interface. Complete commercial mobile applications with multiple functional screens, user authentication, live databases, push notifications, and store deployment are quotation-based. Final cost is calculated directly from your scope—target platforms (Android, iOS, or both), total screen count, backend complexity, offline capability, and third-party integrations.
                   </>
                 )}
               </p>
@@ -783,7 +783,7 @@ export const AppDevelopmentPage = ({ onNavigate }) => {
                   onChange={handleInputChange}
                   className="w-full px-3 py-2.5 rounded-lg bg-white dark:bg-midnight-950 border border-slate-300 dark:border-white/10 text-xs focus:ring-2 focus:ring-flame-500 focus:outline-none"
                 >
-                  <option value="Introductory Prototype / Utility (Starting Baseline)">Introductory Utility / Prototype (Starting Baseline - ₹9,999 onwards)</option>
+                  <option value="Introductory Prototype / Utility (Starting Baseline)">Introductory Utility / Prototype (Starting Baseline - ₹7,999 onwards)</option>
                   <option value="Standard Business App (4-8 Screens)">Standard Business App (4–8 Screens - Quotation-based)</option>
                   <option value="Full Service Booking App (8-15 Screens)">Full Service Booking App (8–15 Screens - Quotation-based)</option>
                   <option value="E-Commerce Shopping App with Cart & Payment">E-Commerce Shopping App with Cart & Payment (Quotation-based)</option>
@@ -853,8 +853,8 @@ export const AppDevelopmentPage = ({ onNavigate }) => {
               </h4>
               <p className="text-xs text-slate-400">
                 {language === 'hi' 
-                  ? 'React और Cloudflare द्वारा संचालित हाई-परफॉर्मेंस वेबसाइट्स (₹4,999 से शुरू)।' 
-                  : 'High-performance websites and client portals starting from ₹4,999 onwards.'}
+                  ? 'React और Cloudflare द्वारा संचालित फ्लैगशिप वेबसाइट्स (₹19,999 से शुरू)।' 
+                  : 'Flagship high-performance websites and client portals starting from ₹19,999 onwards.'}
               </p>
             </div>
           </div>

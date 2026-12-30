@@ -29,6 +29,19 @@ export const ServicesSection = ({ onNavigate }) => {
   const { language } = useLanguage();
   const [activeFilter, setActiveFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const [fxMode, setFxMode] = useState(''); // 'glitch' | 'crash' | ''
+
+  const triggerFx = (filterId) => {
+    const mode = (filterId === 'mobile' || filterId === 'hardware') ? 'crash' : 'glitch';
+    setFxMode('');
+    requestAnimationFrame(() => setFxMode(mode));
+    setTimeout(() => setFxMode(''), 360);
+  };
+
+  const handleFilterSelect = (filterId) => {
+    setActiveFilter(filterId);
+    triggerFx(filterId);
+  };
 
   // Category counts computed dynamically from servicesData
   const categoryCounts = useMemo(() => {
@@ -74,7 +87,7 @@ export const ServicesSection = ({ onNavigate }) => {
   }, [activeFilter, searchQuery]);
 
   return (
-    <section id="services" className="py-16 lg:py-20 relative bg-slate-50 dark:bg-midnight-950 border-t border-slate-200 dark:border-white/5 transition-colors duration-200">
+    <section id="services" className="py-16 lg:py-20 relative bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid border-t border-slate-200 dark:border-white/[0.08] transition-colors duration-200">
       
       {/* Background radial accent */}
       <div className="absolute top-1/2 left-0 w-96 h-96 bg-electric-500/5 blur-[150px] pointer-events-none rounded-full" />
@@ -106,9 +119,14 @@ export const ServicesSection = ({ onNavigate }) => {
               <input
                 type="text"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  triggerFx('search');
+                }}
                 placeholder={language === 'hi' ? 'सेवा खोजें (उदा. SSD, स्क्रीन, आईफोन, AMC, React)...' : 'Search 30 services (e.g. SSD, display, iPhone, AMC, web)...'}
-                className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-white dark:bg-midnight-900 border border-slate-200 dark:border-white/10 text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-flame-500 shadow-xs"
+                className={`w-full pl-10 pr-10 py-2.5 rounded-xl bg-white dark:bg-[#121216] border border-slate-200 dark:border-white/[0.08] text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#FF5500] shadow-xs ${
+                  fxMode ? 'animate-cyber-glitch' : ''
+                }`}
               />
               {searchQuery && (
                 <button
@@ -146,12 +164,12 @@ export const ServicesSection = ({ onNavigate }) => {
             return (
               <button
                 key={tab.id}
-                onClick={() => setActiveFilter(tab.id)}
+                onClick={() => handleFilterSelect(tab.id)}
                 type="button"
-                className={`flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-flame-500 ${
+                className={`flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500] ${
                   isActive
-                    ? 'bg-gradient-to-r from-flame-500 to-crimson-600 text-white shadow-md'
-                    : 'bg-white dark:bg-midnight-900 text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 border border-slate-200 dark:border-white/10 shadow-xs'
+                    ? `bg-[#FF5500] text-white shadow-glow-orange ${fxMode === 'crash' ? 'animate-crash-drop' : fxMode === 'glitch' ? 'animate-cyber-glitch' : ''}`
+                    : 'bg-white dark:bg-[#121216] text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 border border-slate-200 dark:border-white/[0.08] shadow-xs'
                 }`}
                 aria-pressed={isActive}
               >
@@ -188,11 +206,11 @@ export const ServicesSection = ({ onNavigate }) => {
                   return (
                     <button
                       key={tab.id}
-                      onClick={() => setActiveFilter(tab.id)}
+                      onClick={() => handleFilterSelect(tab.id)}
                       type="button"
                       className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-bold transition-all text-left ${
                         isActive
-                          ? 'bg-gradient-to-r from-flame-500 to-crimson-600 text-white shadow-sm'
+                          ? `bg-[#FF5500] text-white shadow-sm ${fxMode === 'crash' ? 'animate-crash-drop' : fxMode === 'glitch' ? 'animate-cyber-glitch' : ''}`
                           : 'text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5'
                       }`}
                       aria-current={isActive ? 'true' : 'false'}
@@ -235,7 +253,7 @@ export const ServicesSection = ({ onNavigate }) => {
           </aside>
 
           {/* CENTRE COLUMN: Main Service Catalogue */}
-          <main className="flex-1 w-full min-w-0">
+          <main className={`flex-1 w-full min-w-0 ${fxMode === 'crash' ? 'animate-crash-drop' : fxMode === 'glitch' ? 'animate-cyber-glitch' : ''}`}>
             
             {/* Dedicated Financial Risk Disclosure when viewing Trading Automation */}
             {(activeFilter === 'trading' || activeFilter === 'all') && (

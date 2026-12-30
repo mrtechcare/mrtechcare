@@ -138,7 +138,7 @@ export const QuotationsSection = () => {
   };
 
   return (
-    <section id="quotations" className="py-16 lg:py-20 relative bg-slate-50 dark:bg-midnight-950 border-t border-slate-200 dark:border-white/5 transition-colors duration-200">
+    <section id="quotations" className="py-16 lg:py-20 relative bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid border-t border-slate-200 dark:border-white/[0.08] transition-colors duration-200">
       
       {/* Background radial accent */}
       <div className="absolute top-1/3 left-10 w-96 h-96 bg-flame-500/10 blur-[150px] pointer-events-none rounded-full" />
@@ -505,25 +505,33 @@ export const QuotationsSection = () => {
                 </div>
 
                 <div className="space-y-2 pt-1 text-xs">
-                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-midnight-950 border border-slate-200 dark:border-white/5 font-mono">
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
                     <span className="text-slate-700 dark:text-slate-300">Remote Single Support</span>
-                    <span className="font-bold text-flame-600 dark:text-flame-400">Starts ₹199</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹199</span>
                   </div>
-                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-midnight-950 border border-slate-200 dark:border-white/5 font-mono">
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
                     <span className="text-slate-700 dark:text-slate-300">Doorstep On-Site Diagnostic</span>
-                    <span className="font-bold text-flame-600 dark:text-flame-400">Starts ₹399</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹399</span>
                   </div>
-                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-midnight-950 border border-slate-200 dark:border-white/5 font-mono">
-                    <span className="text-slate-700 dark:text-slate-300">Windows Full OS Setup</span>
-                    <span className="font-bold text-flame-600 dark:text-flame-400">Standard ₹499</span>
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
+                    <span className="text-slate-700 dark:text-slate-300">SSD & RAM Speed Upgrade</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹499</span>
                   </div>
-                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-midnight-950 border border-slate-200 dark:border-white/5 font-mono">
-                    <span className="text-slate-700 dark:text-slate-300">Android Software Fixes</span>
-                    <span className="font-bold text-flame-600 dark:text-flame-400">Starts ₹499</span>
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
+                    <span className="text-slate-700 dark:text-slate-300">Windows Setup / Android Fixes</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹599</span>
                   </div>
-                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-midnight-950 border border-slate-200 dark:border-white/5 font-mono">
-                    <span className="text-slate-700 dark:text-slate-300">iPhone Software Fixes</span>
-                    <span className="font-bold text-flame-600 dark:text-flame-400">Starts ₹699</span>
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
+                    <span className="text-slate-700 dark:text-slate-300">iPhone Software Recovery</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹799</span>
+                  </div>
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-[#0A0A0C] border border-slate-200 dark:border-white/[0.08] font-mono">
+                    <span className="text-slate-700 dark:text-slate-300">Mobile App Development</span>
+                    <span className="font-bold text-electric-500 dark:text-electric-400">Starts ₹7,999</span>
+                  </div>
+                  <div className="flex items-center justify-between p-2.5 rounded-xl bg-[#FF5500]/10 dark:bg-[#FF5500]/15 border border-[#FF5500]/30 font-mono">
+                    <span className="font-bold text-slate-900 dark:text-white">Website Building (Flagship)</span>
+                    <span className="font-bold text-[#FF5500]">Starts ₹19,999</span>
                   </div>
                 </div>
               </div>

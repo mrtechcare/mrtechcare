@@ -17,15 +17,15 @@ html.light {
 body {
   margin: 0;
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background-color: #F8FAFC;
+  background-color: #F8F9FA;
   color: #0F172A;
   overflow-x: hidden;
-  transition: background-color 0.25s ease, color 0.25s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 html.dark body {
-  background-color: #04070D;
-  color: #F1F5F9;
+  background-color: #0A0A0C;
+  color: #F8FAFC;
 }
 
 /* Custom scrollbars */
@@ -38,7 +38,7 @@ html.dark body {
 }
 
 html.dark ::-webkit-scrollbar-track {
-  background: #080E19;
+  background: #0A0A0C;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -47,44 +47,230 @@ html.dark ::-webkit-scrollbar-track {
 }
 
 html.dark ::-webkit-scrollbar-thumb {
-  background: #1A2A47;
+  background: #27272F;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #F97316;
+  background: #FF5500;
 }
 
-/* Tech Grid Pattern */
+/* Technical Blueprint Grid Overlay (Veloce Tech style) */
 .bg-tech-grid {
-  background-size: 36px 36px;
-  background-image: 
-    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
 }
 
 html.dark .bg-tech-grid {
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
 }
 
 .bg-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(22, 119, 255, 0.12) 0%, rgba(249, 115, 22, 0.08) 40%, rgba(248, 250, 252, 0) 75%);
+  background: radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.08) 0%, rgba(22, 119, 255, 0.06) 40%, rgba(248, 249, 250, 0) 75%);
 }
 
 html.dark .bg-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(22, 119, 255, 0.15) 0%, rgba(249, 115, 22, 0.08) 35%, rgba(4, 7, 13, 0) 70%);
+  background: radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.12) 0%, rgba(22, 119, 255, 0.08) 35%, rgba(10, 10, 12, 0) 70%);
 }
 
-/* Card Elevated */
+/* Industrial-Tech Card Elevation */
 .card-theme {
-  background-color: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-theme:hover {
+  transform: translateY(-4px);
+  border-color: #FF5500;
+  box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(255, 85, 0, 0.25);
 }
 
 html.dark .card-theme {
-  background-color: rgba(12, 21, 37, 0.75);
+  background-color: #121216;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.65);
 }
+
+html.dark .card-theme:hover {
+  transform: translateY(-4px);
+  border-color: #FF5500;
+  box-shadow: 0 22px 45px -12px rgba(0, 0, 0, 0.85), 0 0 24px -6px rgba(255, 85, 0, 0.25);
+}
+
+/* Hero Diagnostic Card 3D Float Shadows */
+.hero-diagnostic-card {
+  box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.12);
+}
+
+html.dark .hero-diagnostic-card {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* Primary Orange CTA Glow & Lift */
+.btn-cta-orange {
+  background-color: #FF5500;
+  box-shadow: 0 10px 25px -5px rgba(255, 85, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-cta-orange:hover {
+  background-color: #FF661A;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -5px rgba(255, 85, 0, 0.55);
+}
+
+.btn-cta-orange:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+/* WhatsApp Green CTA Glow & Lift */
+.btn-cta-whatsapp {
+  box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-cta-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -5px rgba(16, 185, 129, 0.5);
+}
+
+.btn-cta-whatsapp:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+/* Short Cyber-Glitch & Crash Micro-Animations (320ms, non-blocking) */
+@keyframes cyber-glitch {
+  0% {
+    transform: translate(0, 0) skewX(0deg);
+    filter: none;
+  }
+  20% {
+    transform: translate(-2px, 1px) skewX(-4deg);
+    box-shadow: -2px 0 #FF5500, 2px 0 #00F0FF;
+  }
+  40% {
+    transform: translate(2px, -1px) skewX(4deg);
+    box-shadow: 2px 0 #FF5500, -2px 0 #00F0FF;
+  }
+  60% {
+    transform: translate(-1px, 1px) skewX(-2deg);
+    box-shadow: -1px 0 #FF5500, 1px 0 #00F0FF;
+  }
+  80% {
+    transform: translate(1px, 0) skewX(1deg);
+  }
+  100% {
+    transform: translate(0, 0) skewX(0deg);
+    filter: none;
+  }
+}
+
+@keyframes crash-drop {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(3px) rotate(-3deg);
+    box-shadow: -2px 0 #EF4444, 2px 0 #FF5500;
+  }
+  55% {
+    transform: translateY(-2px) rotate(2deg);
+  }
+  80% {
+    transform: translateY(1px) rotate(-1deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes bot-bob {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translateY(-7px) rotate(-2.5deg) scale(1.03, 0.98);
+  }
+  50% {
+    transform: translateY(-1px) rotate(0deg) scale(0.98, 1.02);
+  }
+  75% {
+    transform: translateY(-5px) rotate(2.5deg) scale(1.02, 0.99);
+  }
+}
+
+@keyframes bot-wink {
+  0%, 42%, 52%, 86%, 94%, 100% {
+    transform: scaleY(1);
+  }
+  47%, 90% {
+    transform: scaleY(0.16);
+  }
+}
+
+@keyframes bot-arm-left {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(-12deg);
+  }
+}
+
+@keyframes bot-arm-right {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(12deg);
+  }
+}
+
+.animate-cyber-glitch {
+  animation: cyber-glitch 0.32s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.animate-crash-drop {
+  animation: crash-drop 0.36s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.animate-bot-bob {
+  animation: bot-bob 2.1s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.animate-bot-wink {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: bot-wink 3.6s ease-in-out infinite;
+}
+
+.animate-bot-arm-left {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: bot-arm-left 1.6s ease-in-out infinite;
+}
+
+.animate-bot-arm-right {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: bot-arm-right 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cyber-glitch,
+  .animate-crash-drop,
+  .animate-bot-bob,
+  .animate-bot-wink,
+  .animate-bot-arm-left,
+  .animate-bot-arm-right {
+    animation: none !important;
+  }
+}
+

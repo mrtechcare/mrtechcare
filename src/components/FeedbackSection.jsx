@@ -151,7 +151,7 @@ export const FeedbackSection = () => {
     : reviews.filter(r => r.service_category === activeCategoryFilter);
 
   return (
-    <section className="py-12 sm:py-16 bg-white dark:bg-midnight-950 transition-colors duration-200" id="feedback">
+    <section className="py-12 sm:py-16 bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid transition-colors duration-200" id="feedback">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

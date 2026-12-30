@@ -22,100 +22,119 @@ export const Hero = () => {
     : 'Hello Team MrTech Care, I would like to book a service for my device troubleshooting.';
 
   return (
-    <section id="home" className="relative pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20 overflow-hidden bg-white dark:bg-midnight-950 transition-colors duration-200">
+    <section id="home" className="relative pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-14 lg:pb-20 overflow-hidden bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid transition-colors duration-200">
       
-      {/* Background Decorative Glow Blobs */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[320px] bg-electric-500/10 blur-[130px] pointer-events-none rounded-full" />
-      <div className="absolute top-1/3 right-10 w-[400px] h-[300px] bg-flame-500/15 blur-[120px] pointer-events-none rounded-full" />
+      {/* Subtle Ambient Industrial Glow */}
+      <div className="absolute top-1/4 right-1/4 w-[520px] h-[360px] bg-[#FF5500]/[0.06] dark:bg-[#FF5500]/[0.09] blur-[140px] pointer-events-none rounded-full" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Genuine Operational Status Pill */}
-        <div className="mb-5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-flame-50 dark:bg-flame-500/15 border border-flame-200 dark:border-flame-500/30 shadow-xs">
-          <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-          <span className="text-xs font-bold text-flame-800 dark:text-flame-300">
+        {/* Monospace Industrial Eyebrow Badge */}
+        <div className="mb-5 inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#FF5500]/10 border border-[#FF5500]/35 shadow-2xs">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#FF5500] animate-pulse shrink-0" />
+          <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-[#FF5500]">
             {t('hero.statusPill')}
           </span>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           
           {/* Left Hero Content */}
           <div className="lg:col-span-7 flex flex-col text-left">
-            
-            {/* Stylish Brand Identity Badge (Cooljazz / Handwritten Style) */}
-            <div className="flex items-center gap-2.5 sm:gap-3 mb-2.5">
-              <span className="font-script text-3xl sm:text-4xl font-bold text-flame-600 dark:text-flame-400 select-none">
-                MrTech Care
-              </span>
-              <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-flame-100 dark:bg-flame-500/15 text-flame-800 dark:text-flame-300 border border-flame-200 dark:border-flame-500/30">
-                Your Tech. Our Care.
-              </span>
-            </div>
 
-            {/* Main Headline - Jet Navy in Light Mode, Bright White in Dark Mode */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-[1.15]">
+            {/* Massive Bold Geometric Uppercase Headline (Veloce Tech Style) */}
+            <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-extrabold uppercase text-slate-900 dark:text-white tracking-[-0.03em] leading-[1.03]">
               {t('hero.headlineStart')}{' '}
-              <span className="bg-gradient-to-r from-flame-600 via-crimson-600 to-electric-600 dark:from-flame-400 dark:via-crimson-400 dark:to-electric-400 bg-clip-text text-transparent">
+              <span className="text-[#FF5500]">
                 {t('hero.headlineHighlight')}
               </span>
             </h1>
 
-            {/* Subtitle - Deep Slate in Light Mode */}
-            <p className="mt-3 text-lg sm:text-xl font-bold text-slate-800 dark:text-slate-200">
+            {/* Subtitle */}
+            <p className="mt-4 text-base sm:text-lg font-bold text-slate-800 dark:text-slate-200">
               {t('hero.subtitle')}
             </p>
 
-            {/* Description - High Contrast Readable Text */}
-            <p className="mt-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-2xl font-normal">
+            {/* Description */}
+            <p className="mt-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-xl font-normal">
               {t('hero.description')}
             </p>
 
-            {/* Call to Actions with High-Contrast Solid Buttons */}
-            <div className="mt-6 sm:mt-7 flex flex-wrap items-center gap-3">
+            {/* Call to Actions with Industrial Sharpness & Glows */}
+            <div className="mt-7 flex flex-wrap items-center gap-3">
               <a
                 href="#estimator"
-                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-flame-500 via-flame-600 to-crimson-600 hover:from-flame-600 hover:to-crimson-700 rounded-xl shadow-xs hover:shadow-md active:scale-95 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-flame-500"
+                className="btn-cta-orange inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 text-xs sm:text-sm font-bold text-white rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500]"
               >
-                <Sparkles className="w-4 h-4 text-amber-200" />
                 <span>{t('hero.bookBtn')}</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
 
               <a
                 href="#services"
-                className="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3 text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100 bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 border border-slate-300 dark:border-white/15 rounded-xl transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400"
+                className="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3 text-xs sm:text-sm font-bold text-[#FF5500] bg-[#FF5500]/[0.06] hover:bg-[#FF5500]/[0.12] border border-[#FF5500]/40 rounded-lg hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500]"
               >
                 <span>{t('hero.exploreBtn')}</span>
+                <Sparkles className="w-3.5 h-3.5" />
               </a>
 
               <a
                 href={createWhatsAppLink(heroWhatsAppMsg)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-xs transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+                className="btn-cta-whatsapp inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
                 <MessageSquare className="w-4 h-4 fill-current" />
                 <span>{t('hero.whatsappBtn')}</span>
               </a>
             </div>
 
-            {/* Trust Highlights Checklist */}
-            <div className="mt-7 pt-5 border-t border-slate-200 dark:border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                <MapPin className="w-4 h-4 text-flame-600 dark:text-flame-400 shrink-0 mt-0.5" />
+            {/* 3-Column Industrial Metrics Strip (with 1px Vertical Dividers) */}
+            <div className="mt-8 pt-6 border-t border-slate-200 dark:border-white/[0.08] grid grid-cols-3 gap-4 sm:gap-6 max-w-xl">
+              <div className="pr-2 border-r border-slate-200 dark:border-white/[0.08]">
+                <span className="block text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight font-mono">
+                  30+
+                </span>
+                <span className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium">
+                  {language === 'hi' ? 'सत्यापित टेक सेवाएं' : 'Verified Tech Services'}
+                </span>
+              </div>
+
+              <div className="pr-2 border-r border-slate-200 dark:border-white/[0.08]">
+                <span className="block text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight font-mono">
+                  ₹199+
+                </span>
+                <span className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium">
+                  {language === 'hi' ? 'शुरुआती रिमोट शुल्क' : 'Transparent Starting Fee'}
+                </span>
+              </div>
+
+              <div>
+                <span className="block text-xl sm:text-2xl font-extrabold text-[#FF5500] tracking-tight font-mono">
+                  NCR + IN
+                </span>
+                <span className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium">
+                  {language === 'hi' ? 'डोरस्टेप व रिमोट सपोर्ट' : 'Doorstep & Pan-India'}
+                </span>
+              </div>
+            </div>
+
+            {/* Compact Trust Highlights */}
+            <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 font-medium">
+                <MapPin className="w-3.5 h-3.5 text-[#FF5500] shrink-0" />
                 <span>{t('hero.perks.doorstep')}</span>
               </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                <Globe2 className="w-4 h-4 text-electric-600 dark:text-electric-400 shrink-0 mt-0.5" />
+              <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 font-medium">
+                <Globe2 className="w-3.5 h-3.5 text-electric-500 shrink-0" />
                 <span>{t('hero.perks.remote')}</span>
               </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+              <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 font-medium">
+                <ShieldCheck className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
                 <span>{t('hero.perks.honest')}</span>
               </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                <Lock className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+              <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 font-medium">
+                <Lock className="w-3.5 h-3.5 text-amber-500 shrink-0" />
                 <span>{t('hero.perks.secure')}</span>
               </div>
             </div>
@@ -126,11 +145,16 @@ export const Hero = () => {
           <div className="lg:col-span-5 relative mt-4 lg:mt-0">
             <div className="relative mx-auto max-w-lg lg:max-w-none">
               
-              {/* Outer Glow Ring */}
-              <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-flame-500/25 via-crimson-500/20 to-electric-500/25 blur-lg opacity-75"></div>
+              {/* Ambient Radial Orange Glow behind 3D Floating Card */}
+              <div
+                className="absolute -inset-6 rounded-3xl pointer-events-none blur-2xl opacity-85"
+                style={{
+                  background: 'radial-gradient(circle at 50% 50%, rgba(255, 85, 0, 0.24) 0%, rgba(255, 85, 0, 0.08) 45%, transparent 72%)'
+                }}
+              />
 
               {/* Main Workstation Card */}
-              <div className="relative rounded-2xl bg-white dark:bg-midnight-950 border border-slate-200 dark:border-flame-500/30 p-4 sm:p-6 shadow-xl dark:shadow-2xl">
+              <div className="hero-diagnostic-card relative rounded-2xl bg-white/95 dark:bg-[#121216] backdrop-blur-md border border-slate-200/90 dark:border-white/[0.08] p-4 sm:p-6">
                 
                 {/* Console Header Bar */}
                 <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-white/10">

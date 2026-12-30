@@ -32,7 +32,7 @@ export const Footer = ({ onTabChange }) => {
   };
 
   return (
-    <footer className="bg-slate-900 text-slate-300 dark:bg-midnight-950 dark:text-slate-400 border-t border-slate-800 dark:border-white/10 pt-12 pb-16 sm:pb-12 relative overflow-hidden transition-colors">
+    <footer className="bg-slate-900 text-slate-300 dark:bg-[#0A0A0C] dark:text-slate-400 border-t border-slate-800 dark:border-white/[0.08] pt-12 pb-20 sm:pb-14 relative overflow-hidden transition-colors">
       
       {/* Top Subtle Border Highlight */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-flame-500 to-transparent" />
@@ -88,7 +88,7 @@ export const Footer = ({ onTabChange }) => {
                   className="hover:text-flame-400 text-slate-300 dark:text-slate-400 transition-colors text-left flex items-center gap-1.5"
                 >
                   <span>{language === 'hi' ? 'वेबसाइट डेवलपमेंट' : 'Website Development'}</span>
-                  <span className="text-[10px] text-flame-400 font-mono">₹4,999+</span>
+                  <span className="text-[10px] text-[#FF5500] font-mono font-bold">₹19,999+</span>
                 </button>
               </li>
               <li>
@@ -97,7 +97,7 @@ export const Footer = ({ onTabChange }) => {
                   className="hover:text-flame-400 text-slate-300 dark:text-slate-400 transition-colors text-left flex items-center gap-1.5"
                 >
                   <span>{language === 'hi' ? 'मोबाइल ऐप डेवलपमेंट' : 'Mobile App Development'}</span>
-                  <span className="text-[10px] text-electric-400 font-mono">₹9,999+</span>
+                  <span className="text-[10px] text-electric-400 font-mono">₹7,999+</span>
                 </button>
               </li>
               <li>
@@ -229,10 +229,15 @@ export const Footer = ({ onTabChange }) => {
         <div className="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 dark:text-slate-500">
           
           <div className="text-center md:text-left">
-            <p>
-              © {currentYear} MrTech Care. {t('footer.rights')}
-            </p>
-            <p className="mt-1 text-[11px] text-slate-400 dark:text-slate-500 max-w-2xl leading-normal">
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
+              <p className="text-slate-300 dark:text-slate-300 font-semibold">
+                © {currentYear} MrTech Care • <span className="text-[#FF5500] font-bold">ARD Corp</span>. All Rights Reserved.
+              </p>
+              <span className="px-2 py-0.5 rounded bg-white/[0.06] border border-white/[0.1] font-mono text-[10px] uppercase tracking-widest text-slate-300">
+                ARD Corp™ Watermark
+              </span>
+            </div>
+            <p className="mt-1.5 text-[11px] text-slate-400 dark:text-slate-500 max-w-2xl leading-normal">
               {t('footer.disclaimer')}
             </p>
           </div>

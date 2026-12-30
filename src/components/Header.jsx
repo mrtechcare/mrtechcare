@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
@@ -31,6 +31,13 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
   const { theme, toggleTheme, isDark } = useTheme();
   const { user, isAuthenticated } = useAuth();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setIsScrolled(window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const tabs = [
     { id: 'overview', label: language === 'hi' ? 'ओवरव्यू' : 'Overview', icon: LayoutGrid },
@@ -54,7 +61,9 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
     : 'Hello Team MrTech Care, I need assistance with technical support / service.';
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white dark:bg-midnight-950 border-b border-slate-200 dark:border-white/10 shadow-xs transition-colors duration-200">
+    <header className={`sticky top-0 z-50 w-full bg-white/90 dark:bg-[#0A0A0C]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-white/[0.08] transition-all duration-200 ${
+      isScrolled ? 'shadow-md dark:shadow-[0_12px_30px_-10px_rgba(0,0,0,0.85)]' : 'shadow-xs'
+    }`}>
       
       {/* Top Authentic Service Coverage Strip */}
       <div className="bg-gradient-to-r from-slate-900 via-midnight-800 to-slate-900 dark:from-midnight-950 dark:via-midnight-900 dark:to-midnight-950 text-white text-[11px] sm:text-xs py-1.5 px-4 border-b border-white/5">
@@ -96,8 +105,8 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
             <BrandLogo size="md" showText={true} />
           </button>
 
-          {/* Desktop Horizontal Pages / Tabs Bar */}
-          <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1 p-1 rounded-xl bg-slate-100 dark:bg-midnight-900 border border-slate-200 dark:border-white/10 shrink" aria-label="Page Tabs">
+          {/* Desktop Horizontal Pages / Tabs Bar - Clean Industrial Nav */}
+          <nav className="hidden xl:flex items-center gap-1 2xl:gap-1.5 shrink" aria-label="Page Tabs">
             {tabs.map((tab) => {
               const Icon = tab.icon;
               const isServiceGroup = tab.id === 'services';
@@ -109,17 +118,17 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                     <button
                       onClick={() => handleTabClick('services')}
                       type="button"
-                      className={`flex items-center gap-1 xl:gap-1.5 px-2 xl:px-2 2xl:px-3 py-1.5 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-flame-500 whitespace-nowrap ${
+                      className={`flex items-center gap-1.5 px-2.5 2xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500] whitespace-nowrap ${
                         isActive
-                          ? 'bg-gradient-to-r from-flame-500 to-crimson-600 text-white shadow-sm'
-                          : 'text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/80 dark:hover:bg-white/5'
+                          ? 'bg-[#FF5500]/12 text-[#FF5500] border border-[#FF5500]/35'
+                          : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.05] border border-transparent'
                       }`}
                       aria-selected={isActive}
                       role="tab"
                     >
-                      <Icon className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-white' : 'text-slate-500 dark:text-slate-400'}`} />
+                      <Icon className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-[#FF5500]' : 'text-slate-400'}`} />
                       <span>{tab.label}</span>
-                      <ChevronDown className="w-2.5 h-2.5 opacity-70 group-hover:rotate-180 transition-transform duration-200 shrink-0" />
+                      <ChevronDown className="w-3 h-3 opacity-70 group-hover:rotate-180 transition-transform duration-200 shrink-0" />
                     </button>
 
                     {/* Flyout Dropdown for Quick Access to Web & App Dev */}
@@ -145,7 +154,7 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                           <Globe className="w-3.5 h-3.5 text-flame-500" />
                           <span>{language === 'hi' ? 'वेबसाइट डेवलपमेंट' : 'Website Development'}</span>
                         </div>
-                        <span className="text-[10px] text-slate-400 font-mono">₹4,999+</span>
+                        <span className="text-[10px] text-[#FF5500] font-mono font-bold">₹19,999+</span>
                       </button>
                       <button
                         onClick={() => handleTabClick('app-dev')}
@@ -160,7 +169,7 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                           <Smartphone className="w-3.5 h-3.5 text-electric-400" />
                           <span>{language === 'hi' ? 'मोबाइल ऐप डेवलपमेंट' : 'App Development'}</span>
                         </div>
-                        <span className="text-[10px] text-slate-400 font-mono">₹9,999+</span>
+                        <span className="text-[10px] text-slate-400 font-mono">₹7,999+</span>
                       </button>
                     </div>
                   </div>
@@ -172,15 +181,15 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                   key={tab.id}
                   onClick={() => handleTabClick(tab.id)}
                   type="button"
-                  className={`flex items-center gap-1 xl:gap-1.5 px-2 xl:px-2 2xl:px-3 py-1.5 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-flame-500 whitespace-nowrap ${
+                  className={`flex items-center gap-1.5 px-2.5 2xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5500] whitespace-nowrap ${
                     isActive
-                      ? 'bg-gradient-to-r from-flame-500 to-crimson-600 text-white shadow-sm'
-                      : 'text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/80 dark:hover:bg-white/5'
+                      ? 'bg-[#FF5500]/12 text-[#FF5500] border border-[#FF5500]/35'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.05] border border-transparent'
                   }`}
                   aria-selected={isActive}
                   role="tab"
                 >
-                  <Icon className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-white' : 'text-slate-500 dark:text-slate-400'}`} />
+                  <Icon className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-[#FF5500]' : 'text-slate-400'}`} />
                   <span>{tab.label}</span>
                 </button>
               );
@@ -264,7 +273,7 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
               href={createWhatsAppLink(defaultWhatsAppMsg)}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 2xl:px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 active:scale-95 rounded-xl shadow-xs transition-all shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+              className="btn-cta-whatsapp hidden sm:inline-flex items-center gap-1.5 px-2.5 2xl:px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
             >
               <MessageSquare className="w-3.5 h-3.5 fill-current shrink-0" />
               <span>WhatsApp</span>
@@ -351,7 +360,7 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                           <Globe className="w-3.5 h-3.5 text-flame-500" />
                           <span>{language === 'hi' ? 'वेबसाइट डेवलपमेंट' : 'Website Development'}</span>
                         </div>
-                        <span className="text-[10px] font-mono text-slate-400">₹4,999+</span>
+                        <span className="text-[10px] font-mono text-[#FF5500] font-bold">₹19,999+</span>
                       </button>
 
                       <button
@@ -367,7 +376,7 @@ export const Header = ({ activeTab, onTabChange, onOpenPortal }) => {
                           <Smartphone className="w-3.5 h-3.5 text-electric-400" />
                           <span>{language === 'hi' ? 'मोबाइल ऐप डेवलपमेंट' : 'Mobile App Development'}</span>
                         </div>
-                        <span className="text-[10px] font-mono text-slate-400">₹9,999+</span>
+                        <span className="text-[10px] font-mono text-slate-400">₹7,999+</span>
                       </button>
                     </div>
                   )}

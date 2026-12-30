@@ -48,7 +48,7 @@ export const QuickFloatingContact = () => {
         href={createWhatsAppLink(defaultMsg)}
         target="_blank"
         rel="noopener noreferrer"
-        className="relative flex items-center justify-center w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-gradient-to-tr from-emerald-600 via-emerald-500 to-emerald-400 text-white shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-500"
+        className="btn-cta-whatsapp relative flex items-center justify-center w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-gradient-to-tr from-emerald-600 via-emerald-500 to-emerald-400 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-500"
         aria-label="Chat directly with Team MrTech Care on WhatsApp"
         title="Chat on WhatsApp (+91 99909 46044)"
       >

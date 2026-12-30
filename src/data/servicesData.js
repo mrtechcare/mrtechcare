@@ -7,7 +7,7 @@ export const servicesData = [
     category: "hardware",
     icon: "Monitor",
     mode: "doorstep_and_remote",
-    startingPrice: 499,
+    startingPrice: 599,
     badge: "Popular",
     en: {
       title: "Windows Installation, Formatting & Troubleshooting",
@@ -63,7 +63,7 @@ export const servicesData = [
     category: "hardware",
     icon: "Terminal",
     mode: "doorstep_and_remote",
-    startingPrice: 299,
+    startingPrice: 349,
     badge: "Essential",
     en: {
       title: "Driver, BIOS and Boot Issue Resolution",
@@ -91,7 +91,7 @@ export const servicesData = [
     category: "hardware",
     icon: "Laptop",
     mode: "doorstep",
-    startingPrice: 399,
+    startingPrice: 449,
     badge: "Doorstep Delhi NCR",
     en: {
       title: "Laptop Hardware Diagnosis & Repair",
@@ -119,7 +119,7 @@ export const servicesData = [
     category: "hardware",
     icon: "HardDrive",
     mode: "doorstep",
-    startingPrice: 399,
+    startingPrice: 499,
     badge: "Speed Boost",
     en: {
       title: "Desktop Assembly, RAM and SSD Upgrades",
@@ -147,7 +147,7 @@ export const servicesData = [
     category: "hardware",
     icon: "Wifi",
     mode: "doorstep_and_remote",
-    startingPrice: 249,
+    startingPrice: 299,
     badge: "Quick Resolution",
     en: {
       title: "Wi-Fi, Network and Printer Configuration",
@@ -235,7 +235,7 @@ export const servicesData = [
     category: "mobile",
     icon: "Smartphone",
     mode: "remote_and_doorstep",
-    startingPrice: 499,
+    startingPrice: 599,
     badge: "Updated Pricing",
     en: {
       title: "Android Software Troubleshooting & Recovery",
@@ -263,7 +263,7 @@ export const servicesData = [
     category: "mobile",
     icon: "Smartphone",
     mode: "remote_and_doorstep",
-    startingPrice: 699,
+    startingPrice: 799,
     badge: "Updated Pricing",
     en: {
       title: "Apple iPhone & iPad Software Troubleshooting",
@@ -291,7 +291,7 @@ export const servicesData = [
     category: "mobile",
     icon: "Terminal",
     mode: "remote_and_doorstep",
-    startingPrice: 599,
+    startingPrice: 699,
     badge: "Specialized Service",
     en: {
       title: "Firmware Flashing & Custom ROM Installation",
@@ -319,7 +319,7 @@ export const servicesData = [
     category: "mobile",
     icon: "Wrench",
     mode: "doorstep",
-    startingPrice: 299,
+    startingPrice: 399,
     badge: "On-Site Physical",
     en: {
       title: "Mobile Hardware Diagnosis & Screen Assessment",
@@ -351,8 +351,8 @@ export const servicesData = [
     category: "digital",
     icon: "Globe",
     mode: "online",
-    startingPrice: 4999,
-    badge: "Modern Stack",
+    startingPrice: 19999,
+    badge: "Flagship Service",
     en: {
       title: "Modern Web Development",
       shortDesc: "High-performance business websites, portfolio portals, and landing pages built with React, Vite, and Next.js.",
@@ -379,7 +379,7 @@ export const servicesData = [
     category: "digital",
     icon: "Smartphone",
     mode: "online",
-    startingPrice: 9999,
+    startingPrice: 7999,
     badge: "Cross-Platform",
     en: {
       title: "Mobile App Development",
@@ -407,7 +407,7 @@ export const servicesData = [
     category: "digital",
     icon: "Layers",
     mode: "online",
-    startingPrice: 14999,
+    startingPrice: 24999,
     badge: "Cloud Scalable",
     en: {
       title: "SaaS Application Engineering",
@@ -435,7 +435,7 @@ export const servicesData = [
     category: "digital",
     icon: "Code",
     mode: "online",
-    startingPrice: 7999,
+    startingPrice: 12999,
     badge: "Enterprise Grade",
     en: {
       title: "Custom Web Applications & Portals",
@@ -467,7 +467,7 @@ export const servicesData = [
     category: "automation",
     icon: "Sliders",
     mode: "online",
-    startingPrice: 3499,
+    startingPrice: 3999,
     badge: "Time Saver",
     en: {
       title: "Business Workflow Automation",
@@ -495,7 +495,7 @@ export const servicesData = [
     category: "automation",
     icon: "PhoneCall",
     mode: "online",
-    startingPrice: 4999,
+    startingPrice: 5499,
     badge: "Smart Telephony",
     en: {
       title: "Voice Automation & Smart IVR",
@@ -523,7 +523,7 @@ export const servicesData = [
     category: "automation",
     icon: "Bot",
     mode: "online",
-    startingPrice: 5999,
+    startingPrice: 6499,
     badge: "Next-Gen AI",
     en: {
       title: "AI Agents & Custom Support Bots",
@@ -551,7 +551,7 @@ export const servicesData = [
     category: "automation",
     icon: "Database",
     mode: "online",
-    startingPrice: 6999,
+    startingPrice: 8999,
     badge: "Sales & Operations",
     en: {
       title: "Custom CRM Portals",
@@ -579,7 +579,7 @@ export const servicesData = [
     category: "automation",
     icon: "Briefcase",
     mode: "online",
-    startingPrice: 8999,
+    startingPrice: 14999,
     badge: "Tailored Fit",
     en: {
       title: "Custom Business & Operational Software",
@@ -607,7 +607,7 @@ export const servicesData = [
     category: "automation",
     icon: "BarChart3",
     mode: "online",
-    startingPrice: 3999,
+    startingPrice: 4999,
     badge: "Targeted Growth",
     en: {
       title: "Digital Marketing & Local SEO Growth",
@@ -667,7 +667,7 @@ export const servicesData = [
     category: "trading",
     icon: "Coins",
     mode: "online",
-    startingPrice: 7999,
+    startingPrice: 8499,
     badge: "API Integration",
     en: {
       title: "Cryptocurrency Bot Automation",
@@ -783,7 +783,7 @@ export const servicesData = [
     category: "amc",
     icon: "Wrench",
     mode: "contract",
-    startingPrice: 1499,
+    startingPrice: 1999,
     badge: "Preventative Care",
     en: {
       title: "Computer Hardware Maintenance (AMC)",
@@ -811,7 +811,7 @@ export const servicesData = [
     category: "amc",
     icon: "ShieldCheck",
     mode: "contract",
-    startingPrice: 1299,
+    startingPrice: 1499,
     badge: "Continuous Security",
     en: {
       title: "Computer Software Maintenance (AMC)",
@@ -839,7 +839,7 @@ export const servicesData = [
     category: "amc",
     icon: "Briefcase",
     mode: "contract",
-    startingPrice: 4999,
+    startingPrice: 5999,
     badge: "Office & Fleet",
     en: {
       title: "Corporate Annual Maintenance Contracts (AMC)",

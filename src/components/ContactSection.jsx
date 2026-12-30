@@ -98,7 +98,7 @@ export const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-16 lg:py-20 relative bg-slate-50 dark:bg-midnight-950 border-t border-slate-200 dark:border-white/5 transition-colors duration-200">
+    <section id="contact" className="py-16 lg:py-20 relative bg-[#F8F9FA] dark:bg-[#0A0A0C] bg-tech-grid border-t border-slate-200 dark:border-white/[0.08] transition-colors duration-200">
       
       {/* Background Radial Glow */}
       <div className="absolute top-1/4 left-1/3 w-[500px] h-[500px] bg-flame-500/10 blur-[160px] pointer-events-none rounded-full" />
